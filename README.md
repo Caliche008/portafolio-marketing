@@ -37,3 +37,9 @@ V20: restaura dimensiones y apariencia de filtros V18; brillo limitado a CTA y b
 V21: cuatro casos integrados con efectos V20 compartidos. Subir el contenido de este ZIP a la raíz del repositorio, no el ZIP. Luisa usa Identidad_Final.
 
 V22: portadas originales de los cuatro casos de marketing en la galería principal. Los casos y animaciones no se modifican.
+
+## V23
+CV PDF convertido del DOCX entregado, sin cambiar su contenido. Incluye datos de contacto públicos si se publica. Nuevas secciones de trayectoria y formación, enlaces de descarga y correo, metadatos y ajustes de foco y adaptación móvil. Pruebas visuales web pendientes.
+
+
+V24: actualizacion del encabezado y descripcion de la experiencia en la Alcaldia. CV y demas recursos sin cambios.
