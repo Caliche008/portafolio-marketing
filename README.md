@@ -43,3 +43,5 @@ CV PDF convertido del DOCX entregado, sin cambiar su contenido. Incluye datos de
 
 
 V24: actualizacion del encabezado y descripcion de la experiencia en la Alcaldia. CV y demas recursos sin cambios.
+
+V25: ajustes responsive del inicio y contacto; correo visible retirado, enlace mailto conservado. Animaciones de fondo intactas; títulos de contacto sin desplazamiento para evitar superposición.
