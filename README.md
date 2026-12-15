@@ -33,3 +33,7 @@ Capa ambiental continua anclada al documento, sin recortes por sección. Menor d
 V19: zoom hover 6.5%, cursor nube con silueta de flecha y borde esmeralda animado. Se conservan cloud.js, scroll.js, motion.js y atmosphere.js de V18.
 
 V20: restaura dimensiones y apariencia de filtros V18; brillo limitado a CTA y botones de proyecto, conserva cursor y animaciones V19.
+
+V21: cuatro casos integrados con efectos V20 compartidos. Subir el contenido de este ZIP a la raíz del repositorio, no el ZIP. Luisa usa Identidad_Final.
+
+V22: portadas originales de los cuatro casos de marketing en la galería principal. Los casos y animaciones no se modifican.
